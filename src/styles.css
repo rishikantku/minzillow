@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+:root {
+  --bg: #f8fafc;
+  --card: white;
+  --text: #0f172a;
+  --primary: #2563eb;
+}
+
+.dark {
+  --bg: #020617;
+  --card: #020617;
+  --text: #e5e7eb;
+}
+
+button, select, input {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+button.primary {
+  background: var(--primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  transition: transform .2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
