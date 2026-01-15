@@ -1,4 +1,4 @@
-# 🏡 MinZillow Plus
+# 🏡 MinZillow
 
 A minimal yet polished **single-page real estate search application** built with React.  
 Users can browse, sort, paginate, and view property details with modern UI styling, animations, dark mode, and URL routing.
